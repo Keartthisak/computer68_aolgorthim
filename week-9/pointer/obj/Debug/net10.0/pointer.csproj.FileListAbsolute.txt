@@ -1,0 +1,14 @@
+C:\project\Csharp\datastructure\week-9\pointer\bin\Debug\net10.0\pointer.exe
+C:\project\Csharp\datastructure\week-9\pointer\bin\Debug\net10.0\pointer.deps.json
+C:\project\Csharp\datastructure\week-9\pointer\bin\Debug\net10.0\pointer.runtimeconfig.json
+C:\project\Csharp\datastructure\week-9\pointer\bin\Debug\net10.0\pointer.dll
+C:\project\Csharp\datastructure\week-9\pointer\bin\Debug\net10.0\pointer.pdb
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\pointer.GeneratedMSBuildEditorConfig.editorconfig
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\pointer.AssemblyInfoInputs.cache
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\pointer.AssemblyInfo.cs
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\pointer.csproj.CoreCompileInputs.cache
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\pointer.dll
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\refint\pointer.dll
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\pointer.pdb
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\pointer.genruntimeconfig.cache
+C:\project\Csharp\datastructure\week-9\pointer\obj\Debug\net10.0\ref\pointer.dll
